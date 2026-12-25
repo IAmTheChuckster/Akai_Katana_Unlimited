@@ -1,0 +1,11 @@
+# never commit ROM data
+build/
+roms/
+*.zip
+u2
+u4
+u4.*
+u23
+u24
+*.sta
+*.nv
